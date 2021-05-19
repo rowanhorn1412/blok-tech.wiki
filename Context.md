@@ -28,6 +28,13 @@ and this will be the outcome of the function
 Mark Wittenbergen
 ```
 
+## This
+`This` Refers to a Global Object
+By default, the execution context for an execution is global — which means if a code is being executed as part of a function, then this refers to a global object.
+
+In NodeJS a object called global will be the value of `this`
+
+The window object is the global object in the case of the browser. And in a NodeJS environment, a special object called global will be the value of this.
 
 ### Sources
 
