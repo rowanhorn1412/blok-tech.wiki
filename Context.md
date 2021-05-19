@@ -31,12 +31,12 @@ Mark Wittenbergen
 
 ### Sources
 
-Arora, S. (n.d.). Understanding Execution Context and Execution Stack in Javascript. Retrieved June 26, 2020, from https://blog.bitsrc.io/understanding-execution-context-and-execution-stack-in-javascript-1c9ea8642dd0
 
-* Chisholm, K. (March 6, 2020) What is the Difference Between Scope and Context in JavaScript?. Retrieved June 26, 2020, from
-https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/
+* P. (2020, May 4). Understanding the “this” Keyword in JavaScript - Better Programming. Retrieved June 8, 2020, from https://medium.com/better-programming/understanding-the-this-keyword-in-javascript-cb76d4c7c5e8
 
-* Gupta, D. (Jan 6, 2019) Understanding Javascript ‘this’ keyword (Context). Retrieved June 26, 2020, from https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786
+* Arora, S. (n.d.). Understanding Execution Context and Execution Stack in Javascript. Retrieved June 8, 2020, from https://blog.bitsrc.io/understanding-execution-context-and-execution-stack-in-javascript-1c9ea8642dd0
+
+* Zlatkov, A. (2017, August 10). How JavaScript works: an overview of the engine, the runtime, and the call stack. Retrieved June 8, 2020, from https://blog.sessionstack.com/how-does-javascript-actually-work-part-1-b0bacc073cf
 
 
 
