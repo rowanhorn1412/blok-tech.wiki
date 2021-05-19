@@ -98,4 +98,4 @@ function createAcc(req, res) {
 ```
 
 ### Sources
-Dubey, P. (2018, November 7). What is Progressive Enhancement, and why it matters. Retrieved May 15, 2021, from https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
+* Dubey, P. (2018, November 7). What is Progressive Enhancement, and why it matters. Retrieved May 15, 2021, from https://www.freecodecamp.org/news/what-is-progressive-enhancement-and-why-it-matters-e80c7aaf834a/
