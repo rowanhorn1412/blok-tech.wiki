@@ -33,6 +33,6 @@ var bar = 'bar';
 Hoisting isn't only for var declaration. Also function declaration will be moved up to the top of their scope with hoisting. The function declaration will be moved up to the top, above all the variable declaration.
 
 ### Sources
-MDN. (2020, March 27). Hoisting. Retrieved may 16, 2021, from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
+* MDN. (2020, March 27). Hoisting. Retrieved may 16, 2021, from https://developer.mozilla.org/en-US/docs/Glossary/Hoisting
 
-Garcia, T. R. (2018, September 4). A brief review of Scoping and Hoisting in JavaScript. Retrieved May 16, 2021, from https://www.freecodecamp.org/news/a-brief-review-of-scoping-and-hoisting-in-javascript-e74c38283b65/
+* Garcia, T. R. (2018, September 4). A brief review of Scoping and Hoisting in JavaScript. Retrieved May 16, 2021, from https://www.freecodecamp.org/news/a-brief-review-of-scoping-and-hoisting-in-javascript-e74c38283b65/
