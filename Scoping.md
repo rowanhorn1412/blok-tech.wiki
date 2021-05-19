@@ -34,6 +34,6 @@ knockKnock();
 ```
 
 ### Sources
-Liew, Z. (2019, January 16). JavaScript Scope and Closures. Retrieved May 17, 2021, from https://css-tricks.com/javascript-scope-closures/
+* Liew, Z. (2019, January 16). JavaScript Scope and Closures. Retrieved May 17, 2021, from https://css-tricks.com/javascript-scope-closures/
 
-MDN. (2020, February 12). Scope. Retrieved May 17, 2021, from https://developer.mozilla.org/en-US/docs/Glossary/Scope
+* MDN. (2020, February 12). Scope. Retrieved May 17, 2021, from https://developer.mozilla.org/en-US/docs/Glossary/Scope
