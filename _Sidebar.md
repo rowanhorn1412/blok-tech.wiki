@@ -18,7 +18,9 @@
 
 
 ### Back-end
+*   [NPM](https://github.com/rowanhorn1412/blok-tech/wiki/npm)
 *   [NodeJs Routing](https://github.com/rowanhorn1412/blok-tech/wiki/NodeJsRouting)
+*   [MongoDB](https://github.com/rowanhorn1412/blok-tech/wiki/NodeJsRouting)
 *   [Js Templating](https://github.com/rowanhorn1412/blok-tech/wiki/JsTemplating)
 
 https://github.com/rowanhorn1412/blok-tech.wiki.git
