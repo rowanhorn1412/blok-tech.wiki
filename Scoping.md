@@ -12,8 +12,9 @@ When you have a variable declared outside of the function itself. so it means yo
 ```javascript
 Let itsGlobal = 'Who is there?';
 
-function knockKnock
+function knockKnock() {
 console.log(itsGlobal);
+}
 
 knockKnock();
 // console.log gives Who is there?
