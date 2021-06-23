@@ -50,7 +50,7 @@ knockKnock();
 `let` allows you to declare variables that are limited to the scope of a block statement, or expression on which it is used.
 `var` declares a variable locally or globally to an entire function regardless of the block scope.
 
-## Why is Scope Important?
+## How does it work?
 Scope defines where variables can be accessed or referenced. While some variables can be accessed from anywhere within a program, other variables may only be available in a specific context. Scope also gives more availability of the variables, this can cause more security.
 
 Let me explain this with to following example:
